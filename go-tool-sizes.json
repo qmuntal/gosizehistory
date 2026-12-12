@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T05:11:34.825072315Z",
+  "generated_at": "2026-12-12T05:00:08.215514102Z",
   "source": "dl.json",
   "releases": [
     {
@@ -54931,8 +54931,8 @@
       "stable": false,
       "development": true,
       "source": "https://github.com/golang/go.git",
-      "revision": "24e8bc0b481ecbe03dd253834fb1621796b4ce0c",
-      "commit_time": "2026-12-11T01:03:55Z",
+      "revision": "8b66a5f5102d116d51deb9fcf0619e908ec192ac",
+      "commit_time": "2026-12-12T00:23:03Z",
       "platforms": [
         {
           "os": "darwin",
@@ -54942,13 +54942,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16611888
+              "size": 16612000
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3044400
+              "size": 3044448
             },
             {
               "name": "asm",
@@ -54960,13 +54960,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/darwin_amd64/cgo",
               "category": "tool",
-              "size": 6092720
+              "size": 6092928
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/darwin_amd64/compile",
               "category": "tool",
-              "size": 29790096
+              "size": 29798736
             },
             {
               "name": "cover",
@@ -54978,7 +54978,7 @@
               "name": "fix",
               "path": "go/pkg/tool/darwin_amd64/fix",
               "category": "tool",
-              "size": 9022624
+              "size": 9241424
             },
             {
               "name": "link",
@@ -54996,7 +54996,7 @@
               "name": "vet",
               "path": "go/pkg/tool/darwin_amd64/vet",
               "category": "tool",
-              "size": 8677552
+              "size": 8887232
             }
           ]
         },
@@ -55008,13 +55008,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15442482
+              "size": 15442610
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2902818
+              "size": 2902882
             },
             {
               "name": "asm",
@@ -55026,13 +55026,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/darwin_arm64/cgo",
               "category": "tool",
-              "size": 5701682
+              "size": 5701906
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/darwin_arm64/compile",
               "category": "tool",
-              "size": 28452562
+              "size": 28453010
             },
             {
               "name": "cover",
@@ -55044,7 +55044,7 @@
               "name": "fix",
               "path": "go/pkg/tool/darwin_arm64/fix",
               "category": "tool",
-              "size": 8538594
+              "size": 8767362
             },
             {
               "name": "link",
@@ -55062,7 +55062,7 @@
               "name": "vet",
               "path": "go/pkg/tool/darwin_arm64/vet",
               "category": "tool",
-              "size": 8211426
+              "size": 8439250
             }
           ]
         },
@@ -55074,13 +55074,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16338615
+              "size": 16338770
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2988612
+              "size": 2988715
             },
             {
               "name": "asm",
@@ -55092,13 +55092,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/dragonfly_amd64/cgo",
               "category": "tool",
-              "size": 5977815
+              "size": 5978088
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/dragonfly_amd64/compile",
               "category": "tool",
-              "size": 29283055
+              "size": 29291700
             },
             {
               "name": "cover",
@@ -55110,7 +55110,7 @@
               "name": "fix",
               "path": "go/pkg/tool/dragonfly_amd64/fix",
               "category": "tool",
-              "size": 8682435
+              "size": 8871124
             },
             {
               "name": "link",
@@ -55128,7 +55128,7 @@
               "name": "vet",
               "path": "go/pkg/tool/dragonfly_amd64/vet",
               "category": "tool",
-              "size": 8343135
+              "size": 8527728
             }
           ]
         },
@@ -55140,13 +55140,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15836625
+              "size": 15836756
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2776163
+              "size": 2776250
             },
             {
               "name": "asm",
@@ -55158,13 +55158,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/freebsd_386/cgo",
               "category": "tool",
-              "size": 5642401
+              "size": 5642634
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/freebsd_386/compile",
               "category": "tool",
-              "size": 27965770
+              "size": 27970271
             },
             {
               "name": "cover",
@@ -55176,7 +55176,7 @@
               "name": "fix",
               "path": "go/pkg/tool/freebsd_386/fix",
               "category": "tool",
-              "size": 7829800
+              "size": 7961105
             },
             {
               "name": "link",
@@ -55194,7 +55194,7 @@
               "name": "vet",
               "path": "go/pkg/tool/freebsd_386/vet",
               "category": "tool",
-              "size": 7507242
+              "size": 7626259
             }
           ]
         },
@@ -55206,13 +55206,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16361759
+              "size": 16361914
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3003331
+              "size": 3003434
             },
             {
               "name": "asm",
@@ -55224,13 +55224,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/freebsd_amd64/cgo",
               "category": "tool",
-              "size": 5992857
+              "size": 5993130
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/freebsd_amd64/compile",
               "category": "tool",
-              "size": 29298097
+              "size": 29306742
             },
             {
               "name": "cover",
@@ -55242,7 +55242,7 @@
               "name": "fix",
               "path": "go/pkg/tool/freebsd_amd64/fix",
               "category": "tool",
-              "size": 8701523
+              "size": 8894308
             },
             {
               "name": "link",
@@ -55260,7 +55260,7 @@
               "name": "vet",
               "path": "go/pkg/tool/freebsd_amd64/vet",
               "category": "tool",
-              "size": 8366556
+              "size": 8542957
             }
           ]
         },
@@ -55272,13 +55272,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16202670
+              "size": 16202801
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2925632
+              "size": 2925719
             },
             {
               "name": "asm",
@@ -55290,13 +55290,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/freebsd_arm/cgo",
               "category": "tool",
-              "size": 5872267
+              "size": 5872500
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/freebsd_arm/compile",
               "category": "tool",
-              "size": 28954728
+              "size": 28955133
             },
             {
               "name": "cover",
@@ -55308,7 +55308,7 @@
               "name": "fix",
               "path": "go/pkg/tool/freebsd_arm/fix",
               "category": "tool",
-              "size": 8127441
+              "size": 8258746
             },
             {
               "name": "link",
@@ -55326,7 +55326,7 @@
               "name": "vet",
               "path": "go/pkg/tool/freebsd_arm/vet",
               "category": "tool",
-              "size": 7858451
+              "size": 7924220
             }
           ]
         },
@@ -55338,13 +55338,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15110599
+              "size": 15110754
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2888781
+              "size": 2888884
             },
             {
               "name": "asm",
@@ -55356,13 +55356,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/freebsd_arm64/cgo",
               "category": "tool",
-              "size": 5665487
+              "size": 5665760
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/freebsd_arm64/compile",
               "category": "tool",
-              "size": 27815114
+              "size": 27815567
             },
             {
               "name": "cover",
@@ -55374,7 +55374,7 @@
               "name": "fix",
               "path": "go/pkg/tool/freebsd_arm64/fix",
               "category": "tool",
-              "size": 8197680
+              "size": 8394561
             },
             {
               "name": "link",
@@ -55392,7 +55392,7 @@
               "name": "vet",
               "path": "go/pkg/tool/freebsd_arm64/vet",
               "category": "tool",
-              "size": 7928205
+              "size": 8125086
             }
           ]
         },
@@ -55404,13 +55404,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16296142
+              "size": 16296297
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2960000
+              "size": 2960103
             },
             {
               "name": "asm",
@@ -55422,13 +55422,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/illumos_amd64/cgo",
               "category": "tool",
-              "size": 5955898
+              "size": 5956171
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/illumos_amd64/compile",
               "category": "tool",
-              "size": 29295686
+              "size": 29304331
             },
             {
               "name": "cover",
@@ -55440,7 +55440,7 @@
               "name": "fix",
               "path": "go/pkg/tool/illumos_amd64/fix",
               "category": "tool",
-              "size": 8696606
+              "size": 8881199
             },
             {
               "name": "link",
@@ -55458,7 +55458,7 @@
               "name": "vet",
               "path": "go/pkg/tool/illumos_amd64/vet",
               "category": "tool",
-              "size": 8357543
+              "size": 8533944
             }
           ]
         },
@@ -55470,13 +55470,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16023359
+              "size": 16019394
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2854246
+              "size": 2850237
             },
             {
               "name": "asm",
@@ -55488,13 +55488,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_386/cgo",
               "category": "tool",
-              "size": 5782455
+              "size": 5782688
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_386/compile",
               "category": "tool",
-              "size": 28195266
+              "size": 28203863
             },
             {
               "name": "cover",
@@ -55506,7 +55506,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_386/fix",
               "category": "tool",
-              "size": 7951111
+              "size": 8082416
             },
             {
               "name": "link",
@@ -55524,7 +55524,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_386/vet",
               "category": "tool",
-              "size": 7624427
+              "size": 7751636
             }
           ]
         },
@@ -55536,13 +55536,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16430036
+              "size": 16430191
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3052895
+              "size": 3052998
             },
             {
               "name": "asm",
@@ -55554,13 +55554,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_amd64/cgo",
               "category": "tool",
-              "size": 6092526
+              "size": 6092799
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_amd64/compile",
               "category": "tool",
-              "size": 29393193
+              "size": 29397742
             },
             {
               "name": "cover",
@@ -55572,7 +55572,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_amd64/fix",
               "category": "tool",
-              "size": 8774090
+              "size": 8958683
             },
             {
               "name": "link",
@@ -55590,7 +55590,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_amd64/vet",
               "category": "tool",
-              "size": 8434989
+              "size": 8619582
             }
           ]
         },
@@ -55602,31 +55602,31 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16275948
+              "size": 16276079
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2996400
+              "size": 2996487
             },
             {
               "name": "asm",
               "path": "go/pkg/tool/linux_arm/asm",
               "category": "tool",
-              "size": 5390278
+              "size": 5455814
             },
             {
               "name": "cgo",
               "path": "go/pkg/tool/linux_arm/cgo",
               "category": "tool",
-              "size": 5948069
+              "size": 5948302
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_arm/compile",
               "category": "tool",
-              "size": 29292059
+              "size": 29292464
             },
             {
               "name": "cover",
@@ -55638,7 +55638,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_arm/fix",
               "category": "tool",
-              "size": 8266506
+              "size": 8397811
             },
             {
               "name": "link",
@@ -55656,7 +55656,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_arm/vet",
               "category": "tool",
-              "size": 7931950
+              "size": 8063255
             }
           ]
         },
@@ -55668,13 +55668,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15184574
+              "size": 15184729
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2959770
+              "size": 2959873
             },
             {
               "name": "asm",
@@ -55686,13 +55686,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_arm64/cgo",
               "category": "tool",
-              "size": 5742064
+              "size": 5742337
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_arm64/compile",
               "category": "tool",
-              "size": 27891258
+              "size": 27891711
             },
             {
               "name": "cover",
@@ -55704,7 +55704,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_arm64/fix",
               "category": "tool",
-              "size": 8271777
+              "size": 8468658
             },
             {
               "name": "link",
@@ -55722,7 +55722,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_arm64/vet",
               "category": "tool",
-              "size": 7936772
+              "size": 8133653
             }
           ]
         },
@@ -55734,13 +55734,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16101815
+              "size": 16101970
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3090590
+              "size": 3090693
             },
             {
               "name": "asm",
@@ -55752,13 +55752,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_loong64/cgo",
               "category": "tool",
-              "size": 6003022
+              "size": 6003295
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_loong64/compile",
               "category": "tool",
-              "size": 29332365
+              "size": 29332818
             },
             {
               "name": "cover",
@@ -55770,7 +55770,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_loong64/fix",
               "category": "tool",
-              "size": 8598535
+              "size": 8795416
             },
             {
               "name": "link",
@@ -55788,7 +55788,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_loong64/vet",
               "category": "tool",
-              "size": 8329066
+              "size": 8525947
             }
           ]
         },
@@ -55800,13 +55800,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 17902602
+              "size": 17902733
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3249694
+              "size": 3249781
             },
             {
               "name": "asm",
@@ -55818,13 +55818,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_mips/cgo",
               "category": "tool",
-              "size": 6528181
+              "size": 6528414
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_mips/compile",
               "category": "tool",
-              "size": 32558985
+              "size": 32559390
             },
             {
               "name": "cover",
@@ -55836,7 +55836,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_mips/fix",
               "category": "tool",
-              "size": 8911906
+              "size": 9043211
             },
             {
               "name": "link",
@@ -55854,7 +55854,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_mips/vet",
               "category": "tool",
-              "size": 8642886
+              "size": 8708655
             }
           ]
         },
@@ -55866,13 +55866,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 18543998
+              "size": 18544153
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3488221
+              "size": 3488324
             },
             {
               "name": "asm",
@@ -55884,13 +55884,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_mips64/cgo",
               "category": "tool",
-              "size": 6925981
+              "size": 6926254
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_mips64/compile",
               "category": "tool",
-              "size": 34401028
+              "size": 34401481
             },
             {
               "name": "cover",
@@ -55902,7 +55902,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_mips64/fix",
               "category": "tool",
-              "size": 9850779
+              "size": 9982124
             },
             {
               "name": "link",
@@ -55920,7 +55920,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_mips64/vet",
               "category": "tool",
-              "size": 9449856
+              "size": 9581201
             }
           ]
         },
@@ -55932,13 +55932,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 18544105
+              "size": 18544260
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3488314
+              "size": 3488417
             },
             {
               "name": "asm",
@@ -55950,13 +55950,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_mips64le/cgo",
               "category": "tool",
-              "size": 6926036
+              "size": 6926309
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_mips64le/compile",
               "category": "tool",
-              "size": 34401205
+              "size": 34401658
             },
             {
               "name": "cover",
@@ -55968,7 +55968,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_mips64le/fix",
               "category": "tool",
-              "size": 9850972
+              "size": 9982317
             },
             {
               "name": "link",
@@ -55986,7 +55986,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_mips64le/vet",
               "category": "tool",
-              "size": 9450049
+              "size": 9581394
             }
           ]
         },
@@ -55998,13 +55998,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 17902534
+              "size": 17902665
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3249658
+              "size": 3249745
             },
             {
               "name": "asm",
@@ -56016,13 +56016,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_mipsle/cgo",
               "category": "tool",
-              "size": 6528107
+              "size": 6528340
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_mipsle/compile",
               "category": "tool",
-              "size": 32558941
+              "size": 32559346
             },
             {
               "name": "cover",
@@ -56034,7 +56034,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_mipsle/fix",
               "category": "tool",
-              "size": 8911802
+              "size": 9043107
             },
             {
               "name": "link",
@@ -56052,7 +56052,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_mipsle/vet",
               "category": "tool",
-              "size": 8642782
+              "size": 8708551
             }
           ]
         },
@@ -56064,13 +56064,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16278384
+              "size": 16278539
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3160887
+              "size": 3160990
             },
             {
               "name": "asm",
@@ -56082,13 +56082,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_ppc64/cgo",
               "category": "tool",
-              "size": 6143047
+              "size": 6143320
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_ppc64/compile",
               "category": "tool",
-              "size": 29613475
+              "size": 29613928
             },
             {
               "name": "cover",
@@ -56100,7 +56100,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_ppc64/fix",
               "category": "tool",
-              "size": 8736004
+              "size": 8932885
             },
             {
               "name": "link",
@@ -56118,7 +56118,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_ppc64/vet",
               "category": "tool",
-              "size": 8467961
+              "size": 8664842
             }
           ]
         },
@@ -56130,13 +56130,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16275624
+              "size": 16275779
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3160941
+              "size": 3161044
             },
             {
               "name": "asm",
@@ -56148,13 +56148,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_ppc64le/cgo",
               "category": "tool",
-              "size": 6142472
+              "size": 6142745
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_ppc64le/compile",
               "category": "tool",
-              "size": 29613015
+              "size": 29613468
             },
             {
               "name": "cover",
@@ -56166,7 +56166,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_ppc64le/fix",
               "category": "tool",
-              "size": 8735744
+              "size": 8932625
             },
             {
               "name": "link",
@@ -56184,7 +56184,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_ppc64le/vet",
               "category": "tool",
-              "size": 8467609
+              "size": 8664490
             }
           ]
         },
@@ -56196,13 +56196,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 14512130
+              "size": 14512285
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2700499
+              "size": 2700602
             },
             {
               "name": "asm",
@@ -56214,13 +56214,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_riscv64/cgo",
               "category": "tool",
-              "size": 5232652
+              "size": 5232925
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_riscv64/compile",
               "category": "tool",
-              "size": 26193389
+              "size": 26193960
             },
             {
               "name": "cover",
@@ -56232,7 +56232,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_riscv64/fix",
               "category": "tool",
-              "size": 7714618
+              "size": 7911499
             },
             {
               "name": "link",
@@ -56250,7 +56250,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_riscv64/vet",
               "category": "tool",
-              "size": 7441847
+              "size": 7638728
             }
           ]
         },
@@ -56262,13 +56262,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 17198480
+              "size": 17198635
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3290301
+              "size": 3290404
             },
             {
               "name": "asm",
@@ -56280,13 +56280,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/linux_s390x/cgo",
               "category": "tool",
-              "size": 6408409
+              "size": 6408682
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/linux_s390x/compile",
               "category": "tool",
-              "size": 31584348
+              "size": 31584801
             },
             {
               "name": "cover",
@@ -56298,7 +56298,7 @@
               "name": "fix",
               "path": "go/pkg/tool/linux_s390x/fix",
               "category": "tool",
-              "size": 9264344
+              "size": 9461225
             },
             {
               "name": "link",
@@ -56316,7 +56316,7 @@
               "name": "vet",
               "path": "go/pkg/tool/linux_s390x/vet",
               "category": "tool",
-              "size": 8930765
+              "size": 9127646
             }
           ]
         },
@@ -56328,13 +56328,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15813788
+              "size": 15809823
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2766776
+              "size": 2766863
             },
             {
               "name": "asm",
@@ -56346,13 +56346,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/netbsd_386/cgo",
               "category": "tool",
-              "size": 5624539
+              "size": 5624772
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/netbsd_386/compile",
               "category": "tool",
-              "size": 27947908
+              "size": 27956505
             },
             {
               "name": "cover",
@@ -56364,7 +56364,7 @@
               "name": "fix",
               "path": "go/pkg/tool/netbsd_386/fix",
               "category": "tool",
-              "size": 7816130
+              "size": 7943339
             },
             {
               "name": "link",
@@ -56382,7 +56382,7 @@
               "name": "vet",
               "path": "go/pkg/tool/netbsd_386/vet",
               "category": "tool",
-              "size": 7489271
+              "size": 7608288
             }
           ]
         },
@@ -56394,13 +56394,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16333605
+              "size": 16329664
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2992937
+              "size": 2988944
             },
             {
               "name": "asm",
@@ -56412,13 +56412,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/netbsd_amd64/cgo",
               "category": "tool",
-              "size": 5978044
+              "size": 5978317
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/netbsd_amd64/compile",
               "category": "tool",
-              "size": 29283284
+              "size": 29291929
             },
             {
               "name": "cover",
@@ -56430,7 +56430,7 @@
               "name": "fix",
               "path": "go/pkg/tool/netbsd_amd64/fix",
               "category": "tool",
-              "size": 8686803
+              "size": 8875492
             },
             {
               "name": "link",
@@ -56448,7 +56448,7 @@
               "name": "vet",
               "path": "go/pkg/tool/netbsd_amd64/vet",
               "category": "tool",
-              "size": 8347503
+              "size": 8528000
             }
           ]
         },
@@ -56460,13 +56460,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16134927
+              "size": 16135058
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2924587
+              "size": 2924674
             },
             {
               "name": "asm",
@@ -56478,13 +56478,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/netbsd_arm/cgo",
               "category": "tool",
-              "size": 5870939
+              "size": 5871172
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/netbsd_arm/compile",
               "category": "tool",
-              "size": 28953400
+              "size": 28953805
             },
             {
               "name": "cover",
@@ -56496,7 +56496,7 @@
               "name": "fix",
               "path": "go/pkg/tool/netbsd_arm/fix",
               "category": "tool",
-              "size": 8126209
+              "size": 8257514
             },
             {
               "name": "link",
@@ -56514,7 +56514,7 @@
               "name": "vet",
               "path": "go/pkg/tool/netbsd_arm/vet",
               "category": "tool",
-              "size": 7791478
+              "size": 7922783
             }
           ]
         },
@@ -56526,13 +56526,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15108007
+              "size": 15108162
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2887513
+              "size": 2887616
             },
             {
               "name": "asm",
@@ -56544,13 +56544,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/netbsd_arm64/cgo",
               "category": "tool",
-              "size": 5598412
+              "size": 5598685
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/netbsd_arm64/compile",
               "category": "tool",
-              "size": 27813575
+              "size": 27814028
             },
             {
               "name": "cover",
@@ -56562,7 +56562,7 @@
               "name": "fix",
               "path": "go/pkg/tool/netbsd_arm64/fix",
               "category": "tool",
-              "size": 8196280
+              "size": 8393161
             },
             {
               "name": "link",
@@ -56580,7 +56580,7 @@
               "name": "vet",
               "path": "go/pkg/tool/netbsd_arm64/vet",
               "category": "tool",
-              "size": 7926568
+              "size": 8123449
             }
           ]
         },
@@ -56592,13 +56592,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15781437
+              "size": 15781568
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2727140
+              "size": 2723131
             },
             {
               "name": "asm",
@@ -56610,13 +56610,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/openbsd_386/cgo",
               "category": "tool",
-              "size": 5572967
+              "size": 5573200
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/openbsd_386/compile",
               "category": "tool",
-              "size": 27939853
+              "size": 27948450
             },
             {
               "name": "cover",
@@ -56628,7 +56628,7 @@
               "name": "fix",
               "path": "go/pkg/tool/openbsd_386/fix",
               "category": "tool",
-              "size": 7805818
+              "size": 7928931
             },
             {
               "name": "link",
@@ -56646,7 +56646,7 @@
               "name": "vet",
               "path": "go/pkg/tool/openbsd_386/vet",
               "category": "tool",
-              "size": 7474863
+              "size": 7597976
             }
           ]
         },
@@ -56658,13 +56658,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16307435
+              "size": 16307590
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2945843
+              "size": 2945946
             },
             {
               "name": "asm",
@@ -56676,13 +56676,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/openbsd_amd64/cgo",
               "category": "tool",
-              "size": 5919255
+              "size": 5923624
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/openbsd_amd64/compile",
               "category": "tool",
-              "size": 29276962
+              "size": 29281511
             },
             {
               "name": "cover",
@@ -56694,7 +56694,7 @@
               "name": "fix",
               "path": "go/pkg/tool/openbsd_amd64/fix",
               "category": "tool",
-              "size": 8673322
+              "size": 8862011
             },
             {
               "name": "link",
@@ -56712,7 +56712,7 @@
               "name": "vet",
               "path": "go/pkg/tool/openbsd_amd64/vet",
               "category": "tool",
-              "size": 8329926
+              "size": 8514519
             }
           ]
         },
@@ -56724,13 +56724,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16073937
+              "size": 16074068
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2860408
+              "size": 2860495
             },
             {
               "name": "asm",
@@ -56742,13 +56742,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/openbsd_arm/cgo",
               "category": "tool",
-              "size": 5741576
+              "size": 5741809
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/openbsd_arm/compile",
               "category": "tool",
-              "size": 28957666
+              "size": 28958071
             },
             {
               "name": "cover",
@@ -56760,7 +56760,7 @@
               "name": "fix",
               "path": "go/pkg/tool/openbsd_arm/fix",
               "category": "tool",
-              "size": 8062804
+              "size": 8259645
             },
             {
               "name": "link",
@@ -56778,7 +56778,7 @@
               "name": "vet",
               "path": "go/pkg/tool/openbsd_arm/vet",
               "category": "tool",
-              "size": 7728073
+              "size": 7859378
             }
           ]
         },
@@ -56790,13 +56790,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15180358
+              "size": 15180513
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2889866
+              "size": 2889969
             },
             {
               "name": "asm",
@@ -56808,13 +56808,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/openbsd_arm64/cgo",
               "category": "tool",
-              "size": 5535766
+              "size": 5536039
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/openbsd_arm64/compile",
               "category": "tool",
-              "size": 27754245
+              "size": 27754698
             },
             {
               "name": "cover",
@@ -56826,7 +56826,7 @@
               "name": "fix",
               "path": "go/pkg/tool/openbsd_arm64/fix",
               "category": "tool",
-              "size": 8199423
+              "size": 8396304
             },
             {
               "name": "link",
@@ -56844,7 +56844,7 @@
               "name": "vet",
               "path": "go/pkg/tool/openbsd_arm64/vet",
               "category": "tool",
-              "size": 7929711
+              "size": 8126592
             }
           ]
         },
@@ -56856,13 +56856,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16212223
+              "size": 16212378
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 3026089
+              "size": 3026192
             },
             {
               "name": "asm",
@@ -56874,13 +56874,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/openbsd_ppc64/cgo",
               "category": "tool",
-              "size": 5938075
+              "size": 5938348
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/openbsd_ppc64/compile",
               "category": "tool",
-              "size": 29478961
+              "size": 29479414
             },
             {
               "name": "cover",
@@ -56892,7 +56892,7 @@
               "name": "fix",
               "path": "go/pkg/tool/openbsd_ppc64/fix",
               "category": "tool",
-              "size": 8598858
+              "size": 8795739
             },
             {
               "name": "link",
@@ -56910,7 +56910,7 @@
               "name": "vet",
               "path": "go/pkg/tool/openbsd_ppc64/vet",
               "category": "tool",
-              "size": 8330616
+              "size": 8527497
             }
           ]
         },
@@ -56922,13 +56922,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 14445531
+              "size": 14445686
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2632871
+              "size": 2632974
             },
             {
               "name": "asm",
@@ -56940,13 +56940,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/openbsd_riscv64/cgo",
               "category": "tool",
-              "size": 5094531
+              "size": 5094804
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/openbsd_riscv64/compile",
               "category": "tool",
-              "size": 26125307
+              "size": 26125878
             },
             {
               "name": "cover",
@@ -56958,7 +56958,7 @@
               "name": "fix",
               "path": "go/pkg/tool/openbsd_riscv64/fix",
               "category": "tool",
-              "size": 7643763
+              "size": 7840644
             },
             {
               "name": "link",
@@ -56976,7 +56976,7 @@
               "name": "vet",
               "path": "go/pkg/tool/openbsd_riscv64/vet",
               "category": "tool",
-              "size": 7370830
+              "size": 7567795
             }
           ]
         },
@@ -56988,31 +56988,31 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15376128
+              "size": 15374950
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2586674
+              "size": 2585379
             },
             {
               "name": "asm",
               "path": "go/pkg/tool/plan9_386/asm",
               "category": "tool",
-              "size": 4715041
+              "size": 4715081
             },
             {
               "name": "cgo",
               "path": "go/pkg/tool/plan9_386/cgo",
               "category": "tool",
-              "size": 5402735
+              "size": 5402657
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/plan9_386/compile",
               "category": "tool",
-              "size": 27513348
+              "size": 27519515
             },
             {
               "name": "cover",
@@ -57024,7 +57024,7 @@
               "name": "fix",
               "path": "go/pkg/tool/plan9_386/fix",
               "category": "tool",
-              "size": 7624616
+              "size": 7753114
             },
             {
               "name": "link",
@@ -57042,7 +57042,7 @@
               "name": "vet",
               "path": "go/pkg/tool/plan9_386/vet",
               "category": "tool",
-              "size": 7296004
+              "size": 7417986
             }
           ]
         },
@@ -57054,31 +57054,31 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15897132
+              "size": 15896178
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2791992
+              "size": 2791009
             },
             {
               "name": "asm",
               "path": "go/pkg/tool/plan9_amd64/asm",
               "category": "tool",
-              "size": 5008724
+              "size": 5008804
             },
             {
               "name": "cgo",
               "path": "go/pkg/tool/plan9_amd64/cgo",
               "category": "tool",
-              "size": 5743047
+              "size": 5743429
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/plan9_amd64/compile",
               "category": "tool",
-              "size": 28993939
+              "size": 29001606
             },
             {
               "name": "cover",
@@ -57090,7 +57090,7 @@
               "name": "fix",
               "path": "go/pkg/tool/plan9_amd64/fix",
               "category": "tool",
-              "size": 8482723
+              "size": 8671321
             },
             {
               "name": "link",
@@ -57108,7 +57108,7 @@
               "name": "vet",
               "path": "go/pkg/tool/plan9_amd64/vet",
               "category": "tool",
-              "size": 8139300
+              "size": 8319810
             }
           ]
         },
@@ -57120,31 +57120,31 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15534308
+              "size": 15533022
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2658527
+              "size": 2657080
             },
             {
               "name": "asm",
               "path": "go/pkg/tool/plan9_arm/asm",
               "category": "tool",
-              "size": 4967975
+              "size": 4968015
             },
             {
               "name": "cgo",
               "path": "go/pkg/tool/plan9_arm/cgo",
               "category": "tool",
-              "size": 5511270
+              "size": 5511016
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/plan9_arm/compile",
               "category": "tool",
-              "size": 28303310
+              "size": 28310653
             },
             {
               "name": "cover",
@@ -57156,7 +57156,7 @@
               "name": "fix",
               "path": "go/pkg/tool/plan9_arm/fix",
               "category": "tool",
-              "size": 7780506
+              "size": 7908944
             },
             {
               "name": "link",
@@ -57174,7 +57174,7 @@
               "name": "vet",
               "path": "go/pkg/tool/plan9_arm/vet",
               "category": "tool",
-              "size": 7460020
+              "size": 7581838
             }
           ]
         },
@@ -57186,13 +57186,13 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 16300643
+              "size": 16300798
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt",
               "category": "command",
-              "size": 2959750
+              "size": 2959853
             },
             {
               "name": "asm",
@@ -57204,13 +57204,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/solaris_amd64/cgo",
               "category": "tool",
-              "size": 5947271
+              "size": 5947544
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/solaris_amd64/compile",
               "category": "tool",
-              "size": 29295436
+              "size": 29304081
             },
             {
               "name": "cover",
@@ -57222,7 +57222,7 @@
               "name": "fix",
               "path": "go/pkg/tool/solaris_amd64/fix",
               "category": "tool",
-              "size": 8692217
+              "size": 8876810
             },
             {
               "name": "link",
@@ -57240,7 +57240,7 @@
               "name": "vet",
               "path": "go/pkg/tool/solaris_amd64/vet",
               "category": "tool",
-              "size": 8349058
+              "size": 8533651
             }
           ]
         },
@@ -57252,13 +57252,13 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 16887296
+              "size": 16885760
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt.exe",
               "category": "command",
-              "size": 3191296
+              "size": 3189760
             },
             {
               "name": "asm",
@@ -57276,7 +57276,7 @@
               "name": "compile",
               "path": "go/pkg/tool/windows_386/compile.exe",
               "category": "tool",
-              "size": 29340160
+              "size": 29346304
             },
             {
               "name": "cover",
@@ -57288,7 +57288,7 @@
               "name": "fix",
               "path": "go/pkg/tool/windows_386/fix.exe",
               "category": "tool",
-              "size": 8425472
+              "size": 8566272
             },
             {
               "name": "link",
@@ -57306,7 +57306,7 @@
               "name": "vet",
               "path": "go/pkg/tool/windows_386/vet.exe",
               "category": "tool",
-              "size": 8088576
+              "size": 8222720
             }
           ]
         },
@@ -57318,13 +57318,13 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 17039872
+              "size": 17038848
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt.exe",
               "category": "command",
-              "size": 3352064
+              "size": 3351552
             },
             {
               "name": "asm",
@@ -57336,13 +57336,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/windows_amd64/cgo.exe",
               "category": "tool",
-              "size": 6432768
+              "size": 6433280
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/windows_amd64/compile.exe",
               "category": "tool",
-              "size": 30106624
+              "size": 30114304
             },
             {
               "name": "cover",
@@ -57354,7 +57354,7 @@
               "name": "fix",
               "path": "go/pkg/tool/windows_amd64/fix.exe",
               "category": "tool",
-              "size": 9126912
+              "size": 9328128
             },
             {
               "name": "link",
@@ -57372,7 +57372,7 @@
               "name": "vet",
               "path": "go/pkg/tool/windows_amd64/vet.exe",
               "category": "tool",
-              "size": 8785408
+              "size": 8977408
             }
           ]
         },
@@ -57384,13 +57384,13 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 15392768
+              "size": 15391232
             },
             {
               "name": "gofmt",
               "path": "go/bin/gofmt.exe",
               "category": "command",
-              "size": 3098112
+              "size": 3096576
             },
             {
               "name": "asm",
@@ -57402,13 +57402,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/windows_arm64/cgo.exe",
               "category": "tool",
-              "size": 5863936
+              "size": 5864448
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/windows_arm64/compile.exe",
               "category": "tool",
-              "size": 28104704
+              "size": 28111360
             },
             {
               "name": "cover",
@@ -57420,7 +57420,7 @@
               "name": "fix",
               "path": "go/pkg/tool/windows_arm64/fix.exe",
               "category": "tool",
-              "size": 8413696
+              "size": 8615424
             },
             {
               "name": "link",
@@ -57438,7 +57438,7 @@
               "name": "vet",
               "path": "go/pkg/tool/windows_arm64/vet.exe",
               "category": "tool",
-              "size": 8113664
+              "size": 8306176
             }
           ]
         }
