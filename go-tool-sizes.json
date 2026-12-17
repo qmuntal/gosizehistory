@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:05:37.052659677Z",
+  "generated_at": "2026-12-17T04:52:35.314142549Z",
   "source": "dl.json",
   "releases": [
     {
@@ -54931,8 +54931,8 @@
       "stable": false,
       "development": true,
       "source": "https://github.com/golang/go.git",
-      "revision": "8b823515adb77988f3555525efe586b7b7ba5ab8",
-      "commit_time": "2026-12-16T00:44:31Z",
+      "revision": "197c608183d28429934f096f378eb53239472ce7",
+      "commit_time": "2026-12-16T21:37:44Z",
       "platforms": [
         {
           "os": "darwin",
@@ -56922,7 +56922,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 14449413
+              "size": 14449364
             },
             {
               "name": "gofmt",
@@ -56988,7 +56988,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15402812
+              "size": 15402508
             },
             {
               "name": "gofmt",
@@ -57000,13 +57000,13 @@
               "name": "asm",
               "path": "go/pkg/tool/plan9_386/asm",
               "category": "tool",
-              "size": 4717872
+              "size": 4717848
             },
             {
               "name": "cgo",
               "path": "go/pkg/tool/plan9_386/cgo",
               "category": "tool",
-              "size": 5403449
+              "size": 5403481
             },
             {
               "name": "compile",
@@ -57018,7 +57018,7 @@
               "name": "cover",
               "path": "go/pkg/tool/plan9_386/cover",
               "category": "tool",
-              "size": 4944028
+              "size": 4944012
             },
             {
               "name": "fix",
@@ -57054,7 +57054,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15922082
+              "size": 15921826
             },
             {
               "name": "gofmt",
@@ -57066,43 +57066,43 @@
               "name": "asm",
               "path": "go/pkg/tool/plan9_amd64/asm",
               "category": "tool",
-              "size": 5011479
+              "size": 5011495
             },
             {
               "name": "cgo",
               "path": "go/pkg/tool/plan9_amd64/cgo",
               "category": "tool",
-              "size": 5743893
+              "size": 5743941
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/plan9_amd64/compile",
               "category": "tool",
-              "size": 29008529
+              "size": 29008545
             },
             {
               "name": "cover",
               "path": "go/pkg/tool/plan9_amd64/cover",
               "category": "tool",
-              "size": 5315414
+              "size": 5315430
             },
             {
               "name": "fix",
               "path": "go/pkg/tool/plan9_amd64/fix",
               "category": "tool",
-              "size": 8672496
+              "size": 8672512
             },
             {
               "name": "link",
               "path": "go/pkg/tool/plan9_amd64/link",
               "category": "tool",
-              "size": 6899932
+              "size": 6899948
             },
             {
               "name": "preprofile",
               "path": "go/pkg/tool/plan9_amd64/preprofile",
               "category": "tool",
-              "size": 2046395
+              "size": 2046411
             },
             {
               "name": "vet",
@@ -57120,7 +57120,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15559170
+              "size": 15558498
             },
             {
               "name": "gofmt",
@@ -57132,49 +57132,49 @@
               "name": "asm",
               "path": "go/pkg/tool/plan9_arm/asm",
               "category": "tool",
-              "size": 4971110
+              "size": 4971070
             },
             {
               "name": "cgo",
               "path": "go/pkg/tool/plan9_arm/cgo",
               "category": "tool",
-              "size": 5511648
+              "size": 5511632
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/plan9_arm/compile",
               "category": "tool",
-              "size": 28318912
+              "size": 28318936
             },
             {
               "name": "cover",
               "path": "go/pkg/tool/plan9_arm/cover",
               "category": "tool",
-              "size": 5027312
+              "size": 5027264
             },
             {
               "name": "fix",
               "path": "go/pkg/tool/plan9_arm/fix",
               "category": "tool",
-              "size": 7910499
+              "size": 7910451
             },
             {
               "name": "link",
               "path": "go/pkg/tool/plan9_arm/link",
               "category": "tool",
-              "size": 6867961
+              "size": 6867921
             },
             {
               "name": "preprofile",
               "path": "go/pkg/tool/plan9_arm/preprofile",
               "category": "tool",
-              "size": 1949853
+              "size": 1949805
             },
             {
               "name": "vet",
               "path": "go/pkg/tool/plan9_arm/vet",
               "category": "tool",
-              "size": 7582977
+              "size": 7582921
             }
           ]
         },
@@ -57252,7 +57252,7 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 16915456
+              "size": 16914944
             },
             {
               "name": "gofmt",
@@ -57318,7 +57318,7 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 17065984
+              "size": 17065472
             },
             {
               "name": "gofmt",
@@ -57384,7 +57384,7 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 15416320
+              "size": 15415808
             },
             {
               "name": "gofmt",
@@ -57402,13 +57402,13 @@
               "name": "cgo",
               "path": "go/pkg/tool/windows_arm64/cgo.exe",
               "category": "tool",
-              "size": 5864448
+              "size": 5865472
             },
             {
               "name": "compile",
               "path": "go/pkg/tool/windows_arm64/compile.exe",
               "category": "tool",
-              "size": 28117504
+              "size": 28118016
             },
             {
               "name": "cover",
