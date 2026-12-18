@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T04:52:35.314142549Z",
+  "generated_at": "2026-12-18T04:53:02.49305956Z",
   "source": "dl.json",
   "releases": [
     {
@@ -54931,8 +54931,8 @@
       "stable": false,
       "development": true,
       "source": "https://github.com/golang/go.git",
-      "revision": "197c608183d28429934f096f378eb53239472ce7",
-      "commit_time": "2026-12-16T21:37:44Z",
+      "revision": "e787277d0b3c52395648c3565b36e8f6f3d97d3a",
+      "commit_time": "2026-12-18T00:41:46Z",
       "platforms": [
         {
           "os": "darwin",
