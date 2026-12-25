@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T04:53:08.416047317Z",
+  "generated_at": "2026-12-25T04:54:50.755575914Z",
   "source": "dl.json",
   "releases": [
     {
@@ -54931,8 +54931,8 @@
       "stable": false,
       "development": true,
       "source": "https://github.com/golang/go.git",
-      "revision": "e4ef5a2941fbe65c5157153d13fd6fcc334d6ed0",
-      "commit_time": "2026-12-23T21:30:34Z",
+      "revision": "9affd0ffedd88def8409d99a04ac54a53fec1dc1",
+      "commit_time": "2026-12-25T03:22:19Z",
       "platforms": [
         {
           "os": "darwin",
@@ -55512,7 +55512,7 @@
               "name": "link",
               "path": "go/pkg/tool/linux_386/link",
               "category": "tool",
-              "size": 7070249
+              "size": 7074345
             },
             {
               "name": "preprofile",
@@ -56964,7 +56964,7 @@
               "name": "link",
               "path": "go/pkg/tool/openbsd_riscv64/link",
               "category": "tool",
-              "size": 6343303
+              "size": 6343380
             },
             {
               "name": "preprofile",
@@ -57012,7 +57012,7 @@
               "name": "compile",
               "path": "go/pkg/tool/plan9_386/compile",
               "category": "tool",
-              "size": 27529287
+              "size": 27528839
             },
             {
               "name": "cover",
@@ -57030,7 +57030,7 @@
               "name": "link",
               "path": "go/pkg/tool/plan9_386/link",
               "category": "tool",
-              "size": 6711043
+              "size": 6711555
             },
             {
               "name": "preprofile",
@@ -57078,7 +57078,7 @@
               "name": "compile",
               "path": "go/pkg/tool/plan9_amd64/compile",
               "category": "tool",
-              "size": 29012002
+              "size": 29011650
             },
             {
               "name": "cover",
@@ -57096,7 +57096,7 @@
               "name": "link",
               "path": "go/pkg/tool/plan9_amd64/link",
               "category": "tool",
-              "size": 6900549
+              "size": 6900965
             },
             {
               "name": "preprofile",
@@ -57144,7 +57144,7 @@
               "name": "compile",
               "path": "go/pkg/tool/plan9_arm/compile",
               "category": "tool",
-              "size": 28322117
+              "size": 28321661
             },
             {
               "name": "cover",
@@ -57162,7 +57162,7 @@
               "name": "link",
               "path": "go/pkg/tool/plan9_arm/link",
               "category": "tool",
-              "size": 6868598
+              "size": 6869086
             },
             {
               "name": "preprofile",
@@ -57276,7 +57276,7 @@
               "name": "compile",
               "path": "go/pkg/tool/windows_386/compile.exe",
               "category": "tool",
-              "size": 29357056
+              "size": 29356544
             },
             {
               "name": "cover",
@@ -57294,7 +57294,7 @@
               "name": "link",
               "path": "go/pkg/tool/windows_386/link.exe",
               "category": "tool",
-              "size": 7561728
+              "size": 7562240
             },
             {
               "name": "preprofile",
@@ -57342,7 +57342,7 @@
               "name": "compile",
               "path": "go/pkg/tool/windows_amd64/compile.exe",
               "category": "tool",
-              "size": 30124032
+              "size": 30123520
             },
             {
               "name": "cover",
@@ -57408,7 +57408,7 @@
               "name": "compile",
               "path": "go/pkg/tool/windows_arm64/compile.exe",
               "category": "tool",
-              "size": 28122112
+              "size": 28121088
             },
             {
               "name": "cover",
@@ -57426,7 +57426,7 @@
               "name": "link",
               "path": "go/pkg/tool/windows_arm64/link.exe",
               "category": "tool",
-              "size": 7028736
+              "size": 7029760
             },
             {
               "name": "preprofile",
