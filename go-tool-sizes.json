@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T04:54:50.755575914Z",
+  "generated_at": "2026-12-29T05:01:56.991122069Z",
   "source": "dl.json",
   "releases": [
     {
@@ -54931,8 +54931,8 @@
       "stable": false,
       "development": true,
       "source": "https://github.com/golang/go.git",
-      "revision": "9affd0ffedd88def8409d99a04ac54a53fec1dc1",
-      "commit_time": "2026-12-25T03:22:19Z",
+      "revision": "d8a24c1c9c551029d7e96bede05c9824b3d5a9aa",
+      "commit_time": "2026-12-29T02:20:48Z",
       "platforms": [
         {
           "os": "darwin",
@@ -55164,7 +55164,7 @@
               "name": "compile",
               "path": "go/pkg/tool/freebsd_386/compile",
               "category": "tool",
-              "size": 27982857
+              "size": 27974665
             },
             {
               "name": "cover",
@@ -56670,7 +56670,7 @@
               "name": "asm",
               "path": "go/pkg/tool/openbsd_amd64/asm",
               "category": "tool",
-              "size": 5178418
+              "size": 5182514
             },
             {
               "name": "cgo",
@@ -56682,7 +56682,7 @@
               "name": "compile",
               "path": "go/pkg/tool/openbsd_amd64/compile",
               "category": "tool",
-              "size": 29294113
+              "size": 29290017
             },
             {
               "name": "cover",
@@ -56988,7 +56988,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15410030
+              "size": 15410390
             },
             {
               "name": "gofmt",
@@ -57000,7 +57000,7 @@
               "name": "asm",
               "path": "go/pkg/tool/plan9_386/asm",
               "category": "tool",
-              "size": 4719231
+              "size": 4719311
             },
             {
               "name": "cgo",
@@ -57012,7 +57012,7 @@
               "name": "compile",
               "path": "go/pkg/tool/plan9_386/compile",
               "category": "tool",
-              "size": 27528839
+              "size": 27527911
             },
             {
               "name": "cover",
@@ -57054,7 +57054,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15929648
+              "size": 15930096
             },
             {
               "name": "gofmt",
@@ -57066,7 +57066,7 @@
               "name": "asm",
               "path": "go/pkg/tool/plan9_amd64/asm",
               "category": "tool",
-              "size": 5012722
+              "size": 5012802
             },
             {
               "name": "cgo",
@@ -57078,7 +57078,7 @@
               "name": "compile",
               "path": "go/pkg/tool/plan9_amd64/compile",
               "category": "tool",
-              "size": 29011650
+              "size": 29011010
             },
             {
               "name": "cover",
@@ -57120,7 +57120,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15571116
+              "size": 15571396
             },
             {
               "name": "gofmt",
@@ -57132,7 +57132,7 @@
               "name": "asm",
               "path": "go/pkg/tool/plan9_arm/asm",
               "category": "tool",
-              "size": 4972453
+              "size": 4972525
             },
             {
               "name": "cgo",
@@ -57144,7 +57144,7 @@
               "name": "compile",
               "path": "go/pkg/tool/plan9_arm/compile",
               "category": "tool",
-              "size": 28321661
+              "size": 28320685
             },
             {
               "name": "cover",
@@ -57198,7 +57198,7 @@
               "name": "asm",
               "path": "go/pkg/tool/solaris_amd64/asm",
               "category": "tool",
-              "size": 5192640
+              "size": 5196736
             },
             {
               "name": "cgo",
@@ -57264,7 +57264,7 @@
               "name": "asm",
               "path": "go/pkg/tool/windows_386/asm.exe",
               "category": "tool",
-              "size": 5480448
+              "size": 5480960
             },
             {
               "name": "cgo",
@@ -57276,7 +57276,7 @@
               "name": "compile",
               "path": "go/pkg/tool/windows_386/compile.exe",
               "category": "tool",
-              "size": 29356544
+              "size": 29355520
             },
             {
               "name": "cover",
@@ -57318,7 +57318,7 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 17073664
+              "size": 17074176
             },
             {
               "name": "gofmt",
@@ -57384,7 +57384,7 @@
               "name": "go",
               "path": "go/bin/go.exe",
               "category": "command",
-              "size": 15424000
+              "size": 15425024
             },
             {
               "name": "gofmt",
