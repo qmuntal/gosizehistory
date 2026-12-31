@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T04:54:12.832185579Z",
+  "generated_at": "2026-12-31T04:59:23.940304416Z",
   "source": "dl.json",
   "releases": [
     {
@@ -54931,8 +54931,8 @@
       "stable": false,
       "development": true,
       "source": "https://github.com/golang/go.git",
-      "revision": "7e6bb52768a80e5a21fb3d2f7ec7d33cd06131a5",
-      "commit_time": "2026-12-29T19:31:05Z",
+      "revision": "371ba8d4f3f1af045923d00f53984f48568b7818",
+      "commit_time": "2026-12-31T02:25:22Z",
       "platforms": [
         {
           "os": "darwin",
@@ -54972,7 +54972,7 @@
               "name": "cover",
               "path": "go/pkg/tool/darwin_amd64/cover",
               "category": "tool",
-              "size": 5722368
+              "size": 5731072
             },
             {
               "name": "fix",
@@ -55038,7 +55038,7 @@
               "name": "cover",
               "path": "go/pkg/tool/darwin_arm64/cover",
               "category": "tool",
-              "size": 5427650
+              "size": 5428146
             },
             {
               "name": "fix",
@@ -55104,7 +55104,7 @@
               "name": "cover",
               "path": "go/pkg/tool/dragonfly_amd64/cover",
               "category": "tool",
-              "size": 5604531
+              "size": 5617323
             },
             {
               "name": "fix",
@@ -55170,7 +55170,7 @@
               "name": "cover",
               "path": "go/pkg/tool/freebsd_386/cover",
               "category": "tool",
-              "size": 5218328
+              "size": 5231048
             },
             {
               "name": "fix",
@@ -55236,7 +55236,7 @@
               "name": "cover",
               "path": "go/pkg/tool/freebsd_amd64/cover",
               "category": "tool",
-              "size": 5627765
+              "size": 5640557
             },
             {
               "name": "fix",
@@ -55302,7 +55302,7 @@
               "name": "cover",
               "path": "go/pkg/tool/freebsd_arm/cover",
               "category": "tool",
-              "size": 5423794
+              "size": 5424226
             },
             {
               "name": "fix",
@@ -55368,7 +55368,7 @@
               "name": "cover",
               "path": "go/pkg/tool/freebsd_arm64/cover",
               "category": "tool",
-              "size": 5353855
+              "size": 5419895
             },
             {
               "name": "fix",
@@ -55434,7 +55434,7 @@
               "name": "cover",
               "path": "go/pkg/tool/illumos_amd64/cover",
               "category": "tool",
-              "size": 5608325
+              "size": 5621117
             },
             {
               "name": "fix",
@@ -55500,7 +55500,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_386/cover",
               "category": "tool",
-              "size": 5353501
+              "size": 5366221
             },
             {
               "name": "fix",
@@ -55566,7 +55566,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_amd64/cover",
               "category": "tool",
-              "size": 5710388
+              "size": 5723180
             },
             {
               "name": "fix",
@@ -55632,7 +55632,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_arm/cover",
               "category": "tool",
-              "size": 5498738
+              "size": 5499170
             },
             {
               "name": "fix",
@@ -55698,7 +55698,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_arm64/cover",
               "category": "tool",
-              "size": 5495388
+              "size": 5495892
             },
             {
               "name": "fix",
@@ -55764,7 +55764,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_loong64/cover",
               "category": "tool",
-              "size": 5690570
+              "size": 5691074
             },
             {
               "name": "fix",
@@ -55830,7 +55830,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_mips/cover",
               "category": "tool",
-              "size": 6078387
+              "size": 6078819
             },
             {
               "name": "fix",
@@ -55896,7 +55896,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_mips64/cover",
               "category": "tool",
-              "size": 6480490
+              "size": 6480994
             },
             {
               "name": "fix",
@@ -55962,7 +55962,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_mips64le/cover",
               "category": "tool",
-              "size": 6480583
+              "size": 6481041
             },
             {
               "name": "fix",
@@ -56028,7 +56028,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_mipsle/cover",
               "category": "tool",
-              "size": 6078313
+              "size": 6078745
             },
             {
               "name": "fix",
@@ -56094,7 +56094,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_ppc64/cover",
               "category": "tool",
-              "size": 5762920
+              "size": 5763470
             },
             {
               "name": "fix",
@@ -56160,7 +56160,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_ppc64le/cover",
               "category": "tool",
-              "size": 5762567
+              "size": 5763117
             },
             {
               "name": "fix",
@@ -56226,7 +56226,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_riscv64/cover",
               "category": "tool",
-              "size": 5049430
+              "size": 5049934
             },
             {
               "name": "fix",
@@ -56292,7 +56292,7 @@
               "name": "cover",
               "path": "go/pkg/tool/linux_s390x/cover",
               "category": "tool",
-              "size": 6092911
+              "size": 6093461
             },
             {
               "name": "fix",
@@ -56358,7 +56358,7 @@
               "name": "cover",
               "path": "go/pkg/tool/netbsd_386/cover",
               "category": "tool",
-              "size": 5200466
+              "size": 5213186
             },
             {
               "name": "fix",
@@ -56424,7 +56424,7 @@
               "name": "cover",
               "path": "go/pkg/tool/netbsd_amd64/cover",
               "category": "tool",
-              "size": 5604760
+              "size": 5617552
             },
             {
               "name": "fix",
@@ -56490,7 +56490,7 @@
               "name": "cover",
               "path": "go/pkg/tool/netbsd_arm/cover",
               "category": "tool",
-              "size": 5422466
+              "size": 5422898
             },
             {
               "name": "fix",
@@ -56556,7 +56556,7 @@
               "name": "cover",
               "path": "go/pkg/tool/netbsd_arm64/cover",
               "category": "tool",
-              "size": 5352316
+              "size": 5352820
             },
             {
               "name": "fix",
@@ -56622,7 +56622,7 @@
               "name": "cover",
               "path": "go/pkg/tool/openbsd_386/cover",
               "category": "tool",
-              "size": 5183585
+              "size": 5196305
             },
             {
               "name": "fix",
@@ -56688,7 +56688,7 @@
               "name": "cover",
               "path": "go/pkg/tool/openbsd_amd64/cover",
               "category": "tool",
-              "size": 5589433
+              "size": 5602225
             },
             {
               "name": "fix",
@@ -56754,7 +56754,7 @@
               "name": "cover",
               "path": "go/pkg/tool/openbsd_arm/cover",
               "category": "tool",
-              "size": 5426098
+              "size": 5426530
             },
             {
               "name": "fix",
@@ -56820,7 +56820,7 @@
               "name": "cover",
               "path": "go/pkg/tool/openbsd_arm64/cover",
               "category": "tool",
-              "size": 5357709
+              "size": 5358213
             },
             {
               "name": "fix",
@@ -56886,7 +56886,7 @@
               "name": "cover",
               "path": "go/pkg/tool/openbsd_ppc64/cover",
               "category": "tool",
-              "size": 5693160
+              "size": 5693710
             },
             {
               "name": "fix",
@@ -56952,7 +56952,7 @@
               "name": "cover",
               "path": "go/pkg/tool/openbsd_riscv64/cover",
               "category": "tool",
-              "size": 4980463
+              "size": 4981040
             },
             {
               "name": "fix",
@@ -56988,7 +56988,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15410318
+              "size": 15410350
             },
             {
               "name": "gofmt",
@@ -57018,7 +57018,7 @@
               "name": "cover",
               "path": "go/pkg/tool/plan9_386/cover",
               "category": "tool",
-              "size": 4943345
+              "size": 4955326
             },
             {
               "name": "fix",
@@ -57030,7 +57030,7 @@
               "name": "link",
               "path": "go/pkg/tool/plan9_386/link",
               "category": "tool",
-              "size": 6711323
+              "size": 6711355
             },
             {
               "name": "preprofile",
@@ -57054,7 +57054,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15930016
+              "size": 15930064
             },
             {
               "name": "gofmt",
@@ -57078,25 +57078,25 @@
               "name": "compile",
               "path": "go/pkg/tool/plan9_amd64/compile",
               "category": "tool",
-              "size": 29011975
+              "size": 29012055
             },
             {
               "name": "cover",
               "path": "go/pkg/tool/plan9_amd64/cover",
               "category": "tool",
-              "size": 5314643
+              "size": 5327220
             },
             {
               "name": "fix",
               "path": "go/pkg/tool/plan9_amd64/fix",
               "category": "tool",
-              "size": 8673151
+              "size": 8673183
             },
             {
               "name": "link",
               "path": "go/pkg/tool/plan9_amd64/link",
               "category": "tool",
-              "size": 6900789
+              "size": 6900821
             },
             {
               "name": "preprofile",
@@ -57108,7 +57108,7 @@
               "name": "vet",
               "path": "go/pkg/tool/plan9_amd64/vet",
               "category": "tool",
-              "size": 8321688
+              "size": 8321720
             }
           ]
         },
@@ -57120,7 +57120,7 @@
               "name": "go",
               "path": "go/bin/go",
               "category": "command",
-              "size": 15571300
+              "size": 15571308
             },
             {
               "name": "gofmt",
@@ -57150,7 +57150,7 @@
               "name": "cover",
               "path": "go/pkg/tool/plan9_arm/cover",
               "category": "tool",
-              "size": 5026581
+              "size": 5038002
             },
             {
               "name": "fix",
@@ -57162,7 +57162,7 @@
               "name": "link",
               "path": "go/pkg/tool/plan9_arm/link",
               "category": "tool",
-              "size": 6868894
+              "size": 6868902
             },
             {
               "name": "preprofile",
@@ -57174,7 +57174,7 @@
               "name": "vet",
               "path": "go/pkg/tool/plan9_arm/vet",
               "category": "tool",
-              "size": 7583668
+              "size": 7583676
             }
           ]
         },
@@ -57216,7 +57216,7 @@
               "name": "cover",
               "path": "go/pkg/tool/solaris_amd64/cover",
               "category": "tool",
-              "size": 5603979
+              "size": 5616771
             },
             {
               "name": "fix",
@@ -57276,13 +57276,13 @@
               "name": "compile",
               "path": "go/pkg/tool/windows_386/compile.exe",
               "category": "tool",
-              "size": 29356544
+              "size": 29356032
             },
             {
               "name": "cover",
               "path": "go/pkg/tool/windows_386/cover.exe",
               "category": "tool",
-              "size": 5770752
+              "size": 5783040
             },
             {
               "name": "fix",
@@ -57348,7 +57348,7 @@
               "name": "cover",
               "path": "go/pkg/tool/windows_amd64/cover.exe",
               "category": "tool",
-              "size": 6045696
+              "size": 6058496
             },
             {
               "name": "fix",
@@ -57372,7 +57372,7 @@
               "name": "vet",
               "path": "go/pkg/tool/windows_amd64/vet.exe",
               "category": "tool",
-              "size": 8979456
+              "size": 8978944
             }
           ]
         },
@@ -57414,7 +57414,7 @@
               "name": "cover",
               "path": "go/pkg/tool/windows_arm64/cover.exe",
               "category": "tool",
-              "size": 5566976
+              "size": 5579264
             },
             {
               "name": "fix",
@@ -57426,7 +57426,7 @@
               "name": "link",
               "path": "go/pkg/tool/windows_arm64/link.exe",
               "category": "tool",
-              "size": 7029248
+              "size": 7029760
             },
             {
               "name": "preprofile",
